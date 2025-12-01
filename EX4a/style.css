@@ -1,0 +1,37 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.content {
+    text-align: center;
+    font-size: 30px;
+}
+
+
+.big {
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+.small {
+    display: none;
+    background-color: salmon;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+
+@media only screen and (max-width: 500px) {
+    .big {
+        display: none;
+    }
+
+    .small {
+        display: inline-block;
+    }
+}

@@ -1,0 +1,36 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    padding: 20px;
+}
+
+.logo {
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    color: aliceblue;
+    gap: 30px;
+}
+
+
+.hamburger {
+    display: none;
+    font-size: 20px;
+    color: aliceblue
+}
+
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
